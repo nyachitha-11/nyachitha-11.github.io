@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>N. Yachitha | Portfolio</title>
+<meta name="description" content="Portfolio of N. Yachitha, developer and Thiranex virtual intern.">
+<style>
+  :root{
+    --bg:#f3f6f4; --ink:#14231e; --muted:#53655e; --card:#ffffff;
+    --accent:#0f6b57; --accent-ink:#ffffff; --line:#d5dfda;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#0f1815; --ink:#e8f1ed; --muted:#9bb0a8; --card:#16231f; --accent:#4fd1b0; --accent-ink:#06211a; --line:#26372f; }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:Georgia,"Times New Roman",serif;line-height:1.65;font-size:18px}
+  a{color:var(--accent)}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+  .wrap{max-width:960px;margin:0 auto;padding:0 24px}
+  header.nav{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--line);z-index:5}
+  header.nav .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:14px;padding-bottom:14px}
+  .logo{font-weight:700;text-decoration:none;color:var(--ink)}
+  nav a{margin-left:20px;text-decoration:none;color:var(--muted);font-family:system-ui,sans-serif;font-size:15px}
+  nav a:hover{color:var(--accent)}
+  .hero{padding:96px 0 72px}
+  .hero h1{font-size:clamp(2.4rem,7vw,4.4rem);line-height:1.08;margin:0 0 20px;max-width:14ch}
+  .hero p{max-width:52ch;color:var(--muted);margin:0 0 28px}
+  .btn{display:inline-block;padding:12px 22px;border-radius:6px;background:var(--accent);color:var(--accent-ink);text-decoration:none;font-family:system-ui,sans-serif;font-weight:600;margin-right:10px}
+  .btn.alt{background:transparent;color:var(--accent);border:2px solid var(--accent)}
+  section{padding:64px 0;border-top:1px solid var(--line)}
+  h2{font-size:2rem;margin:0 0 28px}
+  .skills{display:flex;flex-wrap:wrap;gap:10px;padding:0;list-style:none;margin:0}
+  .skills li{padding:8px 16px;border:1px solid var(--line);border-radius:999px;background:var(--card);font-family:system-ui,sans-serif;font-size:15px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px}
+  .project{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:24px;display:flex;flex-direction:column}
+  .project h3{margin:0 0 8px;font-size:1.25rem}
+  .project p{color:var(--muted);margin:0 0 14px;font-size:16px;flex:1}
+  .tags{font-family:system-ui,sans-serif;font-size:13px;color:var(--muted);margin-bottom:14px}
+  .project a{font-family:system-ui,sans-serif;font-weight:600;font-size:15px;margin-right:14px}
+  form{display:grid;gap:14px;max-width:520px}
+  label{font-family:system-ui,sans-serif;font-size:15px;font-weight:600}
+  input,textarea{width:100%;padding:12px;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--ink);font:inherit;font-size:16px}
+  #msg{font-family:system-ui,sans-serif;color:var(--accent);min-height:1.4em}
+  footer{padding:32px 0;border-top:1px solid var(--line);color:var(--muted);font-family:system-ui,sans-serif;font-size:14px}
+  @media (max-width:560px){nav a{margin-left:12px}}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="logo" href="#top">N. Yachitha</a>
+    <nav aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="wrap hero">
+    <h1>Hi, I’m N. Yachitha. I build things for the web.</h1>
+    <p>I’m a student developer and virtual intern at Thiranex. I like turning ideas into small, working projects.</p>
+    <a class="btn" href="#projects">See my projects</a>
+    <a class="btn alt" href="#contact">Contact me</a>
+  </div>
+
+  <section id="about"><div class="wrap">
+    <h2>About me</h2>
+    <p>I’m a first-year Computer Science and Engineering (CSE) student at Amrita Vishwa Vidyapeetham. I enjoy learning how websites and applications are built, and I’m building my skills in HTML and Python. As a virtual intern at Thiranex, I’ve been creating projects such as a personal portfolio website, a task management application and an e-commerce web application, and I’m excited to keep learning and building more.</p>
+  </div></section>
+
+  <section id="skills"><div class="wrap">
+    <h2>Skills</h2>
+    <ul class="skills">
+      <li>HTML</li><li>Python basics</li>
+    </ul>
+  </div></section>
+
+  <section id="projects"><div class="wrap">
+    <h2>Projects</h2>
+    <div class="grid">
+      <article class="project">
+        <h3>Personal Portfolio Website</h3>
+        <p>A responsive portfolio site that introduces me, lists my skills and showcases my projects, with a light and dark theme.</p>
+        <div class="tags">HTML, CSS, JavaScript</div>
+        <div><a href="https://github.com/nyachitha-11/personal-portfolio-website">Code</a><a href="https://nyachitha-11.github.io">Live demo</a></div>
+      </article>
+      <article class="project">
+        <h3>Task Management Application</h3>
+        <p>An app to add, edit, complete and delete daily tasks so users can plan their work and track progress.</p>
+        <div class="tags">HTML, CSS, JavaScript</div>
+        <div><a href="https://github.com/nyachitha-11/task-management-app">Code</a></div>
+      </article>
+      <article class="project">
+        <h3>E-commerce Web Application</h3>
+        <p>An online store where users can browse products, add them to a cart and review their order before checkout.</p>
+        <div class="tags">HTML, CSS, JavaScript</div>
+        <div><a href="https://github.com/nyachitha-11/ecommerce-web-app">Code</a></div>
+      </article>
+    </div>
+  </div></section>
+
+  <section id="contact"><div class="wrap">
+    <h2>Contact</h2>
+    <form id="contact-form">
+      <div><label for="name">Name</label><input id="name" name="name" value="Yachitha N" required></div>
+      <div><label for="email">Email</label><input id="email" name="email" type="email" placeholder="xxxxxxxx" required></div>
+      <div><label for="message">Message</label><textarea id="message" name="message" rows="4" placeholder="xxxxxxxxxx" required></textarea></div>
+      <div><button class="btn" type="submit" style="border:0;cursor:pointer">Send message</button></div>
+      <div id="msg" role="status"></div>
+    </form>
+    <p>Or find me on <a href="https://github.com/nyachitha-11">GitHub</a> and <a href="https://www.linkedin.com/in/YOUR-PROFILE">LinkedIn</a>.</p>
+  </div></section>
+</main>
+
+<footer><div class="wrap">© <span id="year"></span> N. Yachitha. Built during the Thiranex virtual internship.</div></footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+  // Paste your Google Apps Script web app URL between the quotes below.
+  var SCRIPT_URL = "PASTE_YOUR_WEB_APP_URL_HERE";
+
+  document.getElementById('contact-form').addEventListener('submit', function(e){
+    e.preventDefault();
+    var form = this, msg = document.getElementById('msg');
+    if (SCRIPT_URL.indexOf('PASTE') === 0) {
+      msg.textContent = 'Form is not connected to Google Sheets yet.';
+      return;
+    }
+    msg.textContent = 'Sending...';
+    fetch(SCRIPT_URL, { method: 'POST', mode: 'no-cors', body: new FormData(form) })
+      .then(function(){ msg.textContent = 'Thanks, your message was sent.'; form.reset(); })
+      .catch(function(){ msg.textContent = 'Could not send. Please try again.'; });
+  });
+</script>
+</body>
+</html>
